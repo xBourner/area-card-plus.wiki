@@ -1,0 +1,1 @@
+Any other questions not mentioned in FAQ? Join [Discord](https://discord.gg/RfVx7hmZD3)
