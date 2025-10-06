@@ -86,24 +86,7 @@
 - **Icon CSS** -  Apply some CSS to the icon only for the individual domain/device_class. For example animation for the icons.
 - **Tap, Double Tap & Hold Behavior** - Specify which action will happen if you click the individual domain/device_class.
 
-
-# Experimental
-This feature is experimental and YAML only (for now)
-
-Add this code
-
-```yaml
-customization_popup:  
-  - type: light                           # change it to the domain you want
-    card: |-
-      type: custom:mushroom-light-card    # change card type to the card you want
-      show_brightness_control: true       # use optional card features (not everything tested)
-      show_color_control: true
-      show_color_temp_control: true
-      use_light_color: true
-```
-
-## Animations
+# Animations
 
 Add this (or other animation css code) to your yaml config.
 
