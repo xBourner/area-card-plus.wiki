@@ -1,9 +1,5 @@
-# Screenshots & Explanation
 
-<details>
-<summary>Show Content</summary>
-
-### More Info/ Popup View
+# More Info/ Popup View
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/popup-view.png" alt="Area Card Plus Header" width="100%">
 
@@ -13,7 +9,7 @@
 
 
 
-### Appearance
+# Appearance
 
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/appearance_area.png" alt="Area Card Plus Appearance" width="40%">
@@ -34,7 +30,7 @@
 - **Tap, Double Tap & Hold Behavior** - Specify which action will happen if you click the card.
 
 
-### Alert Classes
+# Alert Classes
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/alert-classes.png" alt="Area Card Plus Alert Classes" width="40%">
 
@@ -43,7 +39,7 @@
 - **Alert CSS** - Change all CSS properties for device_classes (binary_sensor) at once. For example font-size.
 - **Add Feature** - See below for more information about Customization
 
-### Cover
+# Cover
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/cover.png" alt="Area Card Plus Cover" width="40%">
 
@@ -52,7 +48,7 @@
 - **Cover CSS** - Change all CSS properties for device_classes (cover) at once. For example font-size.
 - **Add Feature** - See below for more information about Customization
 
-### Sensor Classes
+# Sensor Classes
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/sensor.png" alt="Area Card Plus Sensor Classes" width="40%">
 
@@ -60,7 +56,7 @@
 - **Color** - Change all icon colors for device_classes (sensors) at once.
 - **Add Feature** - See below for more information about Customization
 
-### Domain
+# Domain
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/domain.png" alt="Area Card Plus Domain" width="40%">
 
@@ -70,7 +66,7 @@
 - **Hide State Off** - Will hide the domains without an active entity to save some space.
 - **Add Feature** - See below for more information about Customization
 
-### Popup
+# Popup
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/popup.png" alt="Area Card Plus Popup" width="40%">
 
@@ -80,7 +76,7 @@
 - **Hide Entities** - Lets you hide entities you dont want to show in the popup. All available entities from your chosen area should be listed here.
 - **Add Entities** - If you miss any entity or you can't assign them with the correct area. You can add it here to the popup.
 
-### Customization
+# Customization
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/customization-area.png" alt="Area Card Plus Customization" width="40%">
 
@@ -91,7 +87,7 @@
 - **Tap, Double Tap & Hold Behavior** - Specify which action will happen if you click the individual domain/device_class.
 
 
-### Experimental
+# Experimental
 This feature is experimental and YAML only (for now)
 
 Add this code
@@ -107,7 +103,7 @@ customization_popup:
       use_light_color: true
 ```
 
-#### Animations
+## Animations
 
 Add this (or other animation css code) to your yaml config.
 
@@ -129,13 +125,6 @@ And into one of the icon customizations:
 animation: rotation 1s linear infinite;
   ```  
 
-<p align="right">
-  <a href="#top">
-    <img src="https://github.com/xBourner/status-card/blob/main/.github/img/top.png" alt="Back to Top" width="4%">
-  </a>
-</p>
-
-</details>
 
 
 
