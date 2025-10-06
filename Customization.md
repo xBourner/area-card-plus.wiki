@@ -95,6 +95,11 @@
 - **Icon CSS** -  Apply some CSS to the icon only for the individual domain/device_class. For example animation for the icons.
 - **Tap, Double Tap & Hold Behavior** - Specify which action will happen if you click the individual domain/device_class.
 
+## Special Customizations
+
+- **Climate** - Climate domain can be shown as text like (21°C) or as a domain or both. Check put the Display Mode setting in the customization.
+- **Climate** - Climate domain can be shown as always visible even when the state is off. The color of the state indicates if its heating or cooling. Check out Show Set Temperature in the customization.
+
 # Animations
 
 Add this (or other animation css code) to your yaml config.
