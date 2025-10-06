@@ -6,26 +6,25 @@
   - **Popup View** - Displays all entities in the area
   - **Tile Cards** - Shows controllable cards at default
   - **Columns** - Specify how many columns will be shown in the popup (still one on mobile view)
-
-
+  - **Ability to change card type** - You can change the card type in popup via customization settings for each domain.
 
 # Appearance
 
-
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/appearance_area.png" alt="Area Card Plus Appearance" width="40%">
 
+- **Area Name** - Choose a different name if you like. Default is the name in your HA area settings.
+- **Area Name Color** - Choose the name color. Default is the primary text color of your theme.
+- **Area Icon** - Choose the icon to be shown. Default is the icon you specified in your HA area settings.
+- **Area Icon Color** - Choose the icon color. Default is the primary color of your theme.
 - **Theme** - Choose a theme for the card.
 - **Vertical/Horizontal** - Choose the layout of the card. Default is vertical. See top screenshots.
 - **V1/V2** - Choose the design of the card. Default is V1. See top screenshots.
 - **Mirror Card Layout** - Display content on the right side instead of the left. <br>
   <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/mirror.png" alt="Area Card Plus Appearance" width="40%">
-- **Show Icon** - Choose if you want to see icon, picture of both. Also wotks when camera feed is shown. <br>
+
+- **Display Type** - Choose what to show from your area. You can choose area icon, area image, camera feed or a mix of them. <br>
   <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/image.png" alt="Area Card Plus Appearance" width="40%">
-- **Show Camera Feed instead of area picture** - Will show an assigned camera feed instead of icon/picture.
-- **Area Icon** - Choose the icon to be shown. Default is the icon you specified in your HA area settings.
-- **Area Icon Color** - Choose the icon color. Default is the primary color of your theme.
-- **Area Name** - Choose a different name if you like. Default is the name in your HA area settings.
-- **Area Icon Color** - Choose the name color. Default is the primary text color of your theme.
+
 - **CSS** - You can add some CSS to the card directly. You can add css properties to the name and icon.
 - **Tap, Double Tap & Hold Behavior** - Specify which action will happen if you click the card.
 
@@ -52,6 +51,8 @@
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/sensor.png" alt="Area Card Plus Sensor Classes" width="40%">
 
+- **Show Icon** - Shows icons infront of sensor states.
+- **Wrap Sensor** - Shows sensor under each other instaed of next to each other in one line.
 - **Sensor Classes** - Specify the device_classes of sensors to show in the card. Default are all available classes of the area.
 - **Color** - Change all icon colors for device_classes (sensors) at once.
 - **Add Feature** - See below for more information about Customization
@@ -76,6 +77,8 @@
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/popup.png" alt="Area Card Plus Popup" width="40%">
 
+- **Disable Area Group** - Disables the grouping of entities into their domains. Will show all entities in one big group.
+- **Hide unaivalable** - Will hide all unknown or unavailable entities.
 - **Number of Columns** - Specify the amount of columns you will see in the popup
 - **Popup Domain** - Specify the domains to show in the popup. Default are all available domains of the area.
 - **Edit Filter** - Add filters to only show entities that have the same label.
