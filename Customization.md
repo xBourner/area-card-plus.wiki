@@ -66,6 +66,12 @@
 - **Hide State Off** - Will hide the domains without an active entity to save some space.
 - **Add Feature** - See below for more information about Customization
 
+# Custom Buttons
+
+<img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/custom-buttons.png" alt="Area Card Plus Popup" width="40%">
+
+- **Custom Buttons** - Add buttons with Name & Icon to fire HA Actions like navigate or scripts.
+
 # Popup
 
 <img src="https://raw.githubusercontent.com/xbourner/area-card-plus/main/.github/img/popup.png" alt="Area Card Plus Popup" width="40%">
